@@ -1,0 +1,18 @@
+{
+  "name": "feishu-dev-docs",
+  "description": "飞书开放平台开发文档搜索 MCP 集成 - 专用于检索官方 API 文档",
+  "version": "1.0.0",
+  "mcpServers": {
+    "feishu-dev-docs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@larksuiteoapi/lark-mcp",
+        "recall-developer-documents"
+      ]
+    }
+  },
+  "skills": [
+    "./skills/feishu-dev-doc-search/"
+  ]
+}
